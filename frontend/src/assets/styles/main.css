@@ -1,0 +1,55 @@
+
+/* =========================================
+   GLOBAL LIGHT MODE TEXT COLOURS
+========================================= */
+
+.light-theme .page-content {
+  color: #263449 !important;
+}
+
+.light-theme .page-content :is(
+  h1,
+  h2,
+  h3,
+  h4,
+  p,
+  span,
+  strong,
+  b,
+  label,
+  small,
+  li,
+  a,
+  th,
+  td,
+  button
+) {
+  color: #263449 !important;
+}
+
+/* Secondary text */
+.light-theme .page-content :is(
+  .page-eyebrow,
+  .metric-detail,
+  .metric-header,
+  .metric-bottom,
+  .section-heading p,
+  .top-post-stat span,
+  .top-post-details span,
+  .analytics-footer
+) {
+  color: #64748b !important;
+}
+
+/* Keep positive and negative indicators distinct */
+.light-theme .page-content .metric-change {
+  color: #16865d !important;
+}
+
+.light-theme .page-content .metric-change.negative {
+  color: #d64f69 !important;
+}
+
+.light-theme .page-content .engagement-rate {
+  color: #16865d !important;
+}
